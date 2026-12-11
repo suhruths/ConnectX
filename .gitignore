@@ -1,0 +1,13 @@
+# Maven/build output
+target/
+dependency-reduced-pom.xml
+
+# Runtime data (may contain account and chat history)
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.log
